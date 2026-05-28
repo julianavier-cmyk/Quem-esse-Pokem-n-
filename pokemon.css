@@ -1,0 +1,21 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.card {
+  margin-top: 20px;
+  padding: 20px;
+  background: white;
+  display: inline-block;
+  border-radius: 10px;
+}
+
+img {
+  width: 150px;
+}
+
+.silhueta {
+  filter: brightness(0);
+}
